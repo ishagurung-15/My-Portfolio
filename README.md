@@ -1,17 +1,22 @@
-<img width="959" height="449" alt="Screenshot 2026-12-12 092616" src="https://github.com/user-attachments/assets/e1e8b7e2-81e1-4862-81a9-8deba3ab865e" />
-# React + Vite
+My Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio!
 
-Currently, two official plugins are available:
+I'm a Computer Science student and aspiring software developer who enjoys building projects, exploring new technologies, and turning ideas into functional applications. This website is a work in progress, where I'm bringing together my projects, skills, and a little bit about what I do as a developer.
+I'm building it as a space to showcase the things I've worked on, experiment with web technologies, and keep track of my growth along the way.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+What's inside?
+About Me – A short introduction.
+Skills – Technologies and tools I'm familiar with.
+Projects – A collection of my works.
+Contact – A way to get in touch.
 
-## React Compiler
+Built With
+React
+JavaScript
+HTML
+CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The website is still being developed, so some sections and features may change as I continue working on it.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
